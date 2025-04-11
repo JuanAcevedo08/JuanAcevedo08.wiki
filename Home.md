@@ -1,63 +1,57 @@
-# 🏠 Welcome to My Personal Wiki
+<!-- TÍTULO CON ANIMACIÓN -->
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Welcome+to+JuanAcevedo's+Wiki!;Built+with+Passion+and+Code;Explore+my+tech+journey!" alt="Typing SVG">
+</h1>
 
-Hey there! I'm **Juan David Acevedo Neira**, but most people know me as **Juancho**.  
-This README is my personal wiki — a space where I document who I am, what I’m building, and where I’m heading as a future **software developer**.
 
-Whether you're here to get to know me, collaborate, or just explore, you're more than welcome! 🌍
+<p align="center">
+  <img src="https://img.shields.io/badge/Role-Future%20Software%20Developer-blueviolet?style=for-the-badge&logo=codersrank&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Origin-Colombia-yellow?style=for-the-badge&logo=globe&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Language-English%20%2F%20Español-FF5733?style=for-the-badge&logo=translate&logoColor=white"/>
+</p>
 
 ---
 
-## 🚧 What’s This About?
+## 🧭 What is this?
 
-- 💼 My **[Projects](#-projects)** — real things I’ve built or I’m currently building  
-- 📘 My **[Learning Path](#-learning-path)** — courses, topics, and goals  
-- 🧠 My **[Tech Notes](#-tech-notes)** — summaries about programming, networks, and more  
-- 🧰 My **[Resources](#-resources)** — useful stuff I've collected  
-- ✍️ My **[Blog](#-blog)** — thoughts, updates, and milestones
-
-This wiki is a work in progress — just like me.
+This is my **personal wiki**, a place to showcase who I am, what I’m learning, and what I’m building.  
+Whether you're here to connect, collaborate, or explore — you're welcome here! 🌍
 
 ---
 
 ## 📂 Sections
 
-### 🔹 About Me
-A quick overview of who I am, my background, and what motivates me.  
-Coming soon...
+### 🧑‍💻 [About Me](./wiki/About-Me)
+Who am I, what drives me, and where I’m heading in tech.
 
-### 🔹 Projects
-Here I’ll list the things I’ve built or collaborated on. You’ll find links, screenshots, and tech stacks.  
-Coming soon...
+### 🏗️ [Projects](./wiki/Projects)
+Things I've built, worked on, or contributed to — including tech stacks and links.
 
-### 🔹 Learning Path
-I’m on a mission to become a skilled software developer. This section includes:
-- Courses I'm taking
-- Topics I'm learning (HTML, CSS, JavaScript, Python…)
-- Certifications and achievements  
-Coming soon...
+### 🎯 [Learning Path](./wiki/Learning-Path)
+A public record of my journey to become a skilled developer. Includes:
+- Courses
+- Languages
+- Certifications
+- Current topics
 
-### 🔹 Tech Notes
-Short and simple explanations of:
-- Programming concepts
-- Networking basics (TCP/IP, VPNs, Firewalls, etc.)
-- Tools and tricks I find useful  
-Coming soon...
+### 🧠 [Tech Notes](./wiki/Tech-Notes)
+Clean explanations about:
+- Networks (TCP/IP, VPNs, Firewalls)
+- Programming logic
+- Tools and tricks
 
-### 🔹 Resources
-A collection of links, guides, cheat sheets, and tools that I personally use.  
-Coming soon...
+### 🧰 [Resources](./wiki/Resources)
+My curated collection of:
+- Cheat sheets
+- Tools
+- Useful links
 
-### 🔹 Blog
-Personal reflections, progress logs, and things I’ve learned.  
-Coming soon...
+### ✍️ [Blog](./wiki/Blog)
+Personal reflections, milestones, and dev logs.
 
 ---
 
-## 🙌 Let’s Connect
-If you’re working on something cool or just want to say hi, feel free to reach out!
+## ✨ Stay tuned!
 
-> _“This is just the beginning.”_ 🚀  
-
-✍️ My thoughts and updates in the blog
-
-This wiki is always evolving — just like me.
+This wiki will evolve as I grow. New projects, new skills, and more cool stuff coming soon 🚀  
+Thanks for being here ❤️
