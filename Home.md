@@ -24,7 +24,7 @@ Whether you're here to connect, collaborate, or explore — you're welcome here!
 ### 🧑‍💻 [About Me](./wiki/About-Me)
 Who am I, what drives me, and where I’m heading in tech.
 
-### 🏗️ Projects  📂 [Wiki Section](./wiki/Projects)  
+### [🏗️ Projects ](./wiki/Projects)  
 
 🚀 My Projects
 
