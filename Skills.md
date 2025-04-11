@@ -9,7 +9,7 @@ Here’s a showcase of the **technologies, tools, and soft skills** I’ve been 
 
 | Area                | Skills & Technologies |
 |---------------------|------------------------|
-| **Frontend**        | HTML5, CSS3, TailwindCSS, Responsive Design |
+| **Frontend**        | HTML5, CSS3, Responsive Design |
 | **Currently Learning** | Python,Data Scince, Machine Learnig, DJANGO , MYSQL ,SQL,MongoDB |
 | **Tools**           | VS Code, Figma (basics), GitHub , Git , PyCharm |
 | **Networks & Tech** | TCP/IP, Firewalls, VPNs, DNS, IP Static vs Dynamic |
