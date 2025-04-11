@@ -6,7 +6,7 @@
 
 <p align="center">
   <i>“This is just the beginning.”</i><br/>
-  <b>— Juancho</b>
+  <b>— Juan Acevedo</b>
 </p>
 
 ---
