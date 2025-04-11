@@ -24,8 +24,10 @@ Whether you're here to connect, collaborate, or explore — you're welcome here!
 ### 🧑‍💻 [About Me](./wiki/About-Me)
 Who am I, what drives me, and where I’m heading in tech.
 
-### 🏗️ [Projects](./wiki/Projects)
-Things I've built, worked on, or contributed to — including tech stacks and links.
+### 🏗️ Projects  
+📂 [Wiki Section](./wiki/Projects)  
+🔗 [Project Repository](https://github.com/JuanAcevedo08/Mis-Proyectos)
+
 
 ### 🎯 [Learning Path](./wiki/Learning-Path)
 A public record of my journey to become a skilled developer. Includes:
