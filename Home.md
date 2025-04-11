@@ -26,7 +26,7 @@ Who am I, what drives me, and where I’m heading in tech.
 
 ### 🏗️ Projects  
 📂 [Wiki Section](./wiki/Projects)  
-🔗 [Project Repository](https://github.com/JuanAcevedo08/Mis-Proyectos)
+🔗 [Project Repository](https://github.com/JuanAcevedo08/AllProjects)
 
 
 ### 🎯 [Learning Path](./wiki/Learning-Path)
