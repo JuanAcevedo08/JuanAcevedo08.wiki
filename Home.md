@@ -21,7 +21,7 @@ Whether you're here to connect, collaborate, or explore — you're welcome here!
 
 ## 📂 Sections
 
-### 🧑‍💻 [About Me](./wiki/About-Me)
+### 🧑‍💻 [About Me](https://github.com/JuanAcevedo08/JuanAcevedo08/wiki/about-me)
 Who am I, what drives me, and where I’m heading in tech.
 
 ### [🏗️ Projects ](./wiki/Projects)  
