@@ -25,7 +25,8 @@ Whether you're here to connect, collaborate, or explore — you're welcome here!
 Who am I, what drives me, and where I’m heading in tech.
 
 ### 🏗️ Projects  📂 [Wiki Section](./wiki/Projects)  
-## 🚀 My Projects
+
+🚀 My Projects
 
 Welcome to the heart of my creations! 🛠️  
 Here you'll find **all the projects I've built, collaborated on, or am currently developing**. From simple beginnings to more complex builds, this space grows as I grow. 💡
