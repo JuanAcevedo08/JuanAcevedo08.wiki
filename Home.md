@@ -28,13 +28,7 @@ Who am I, what drives me, and where I’m heading in tech.
 
 🚀 My Projects
 
-Welcome to the heart of my creations! 🛠️  
-Here you'll find **all the projects I've built, collaborated on, or am currently developing**. From simple beginnings to more complex builds, this space grows as I grow. 💡
-
-Whether it’s a landing page, an app idea, a networking experiment, or a community tool — it lives here.  
-I constantly update this space as I learn new skills, experiment with technologies, and bring fresh ideas to life.
-
-> 💻 Every project tells a story — and this is where they all come together.
+💻 Every project tells a story — and this is where they all come together.
 
 ✨ **Stick around!** There's always something new cooking.
 
