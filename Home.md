@@ -43,7 +43,7 @@ A public record of my journey to become a skilled developer. Includes:
 - Certifications
 - Current topics
 
-### 🧠 [Tech Notes](./wiki/Tech-Notes)
+### 🧠 [Tech Notes](https://github.com/JuanAcevedo08/JuanAcevedo08/wiki/TECH-NOTES)
 Clean explanations about:
 - Python
 - AI
