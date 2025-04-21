@@ -45,8 +45,8 @@ A public record of my journey to become a skilled developer. Includes:
 
 ### 🧠 [Tech Notes](./wiki/Tech-Notes)
 Clean explanations about:
-- Networks (TCP/IP, VPNs, Firewalls)
-- Programming logic
+- Python
+- AI
 - Tools and tricks
 
 ### 🧰 [Resources](./wiki/Resources)
